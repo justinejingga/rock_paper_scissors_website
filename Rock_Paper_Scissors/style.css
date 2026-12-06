@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap');
+
+body{
+    background-color: #306de0;
+    background-image: linear-gradient(#306de0, #1949a1);
+    font-family: "Pixelify Sans", sans-serif;
+    text-align: center;
+    min-height: 100vh;
+}
+
+h1{
+    text-align-last: center;
+    font-weight: bold;
+    font-size: 64px;
+    -webkit-text-stroke: 1px #ffc400;
+    color: #ffcc00;
+    text-shadow: 2px 2px 5px #05386f99;
+}
+
+.choices{
+    text-align: center;
+}
+
+.choices button{
+    text-align: center;
+    background-color: #ffc400;
+    border-radius: 16px;
+    border: 2px aliceblue;
+    margin: 8px;
+    transition-duration: 0.5s;
+    box-shadow:0 8px 16px 0 #08499099
+}
+
+.choices button:hover{
+    background-color: cornflowerblue;
+}
+
+#resultDisplay{
+    font-size: 64px;
+    text-align: center;
+    text-shadow: 2px 2px 5px #05386f99;
+}
+
+#player{
+    font-size: 32px;
+    color: #ffcc00;
+    text-shadow: 2px 2px 5px #05386f99;
+    text-align: center;
+}
+
+#computer{
+    font-size: 32px;
+    color: #ffcc00;
+    text-shadow: 2px 2px 5px #05386f99;
+    text-align: center;
+}
+
+.score{
+    font-size: 24px;
+    color: #ffffff;
+    text-shadow: 2px 2px 5px #05386f99;
+    display: inline-block;
+    margin-right: 16px;
+}
+
+.playerWin{
+    color: #00ff88;
+}
+
+.computerWin{
+    color: #ff5900;
+}
+
+.tie{
+    color: #ffffff;
+}
